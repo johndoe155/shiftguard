@@ -6,7 +6,7 @@ const ul = 'list-disc space-y-1 pl-5 font-body text-[15px] leading-relaxed text-
 
 export default function RefundPolicy() {
   return (
-    <LegalLayout title="Refund Policy" effectiveDate="[Insert launch date]">
+    <LegalLayout title="Refund Policy" effectiveDate="August 19, 2026.">
       <p className={p}>
         All ShiftGuard subscriptions are sold and billed by Paddle.com, acting as merchant of
         record. Paddle appears on your bank or card statement and handles the mechanics of any
@@ -67,8 +67,8 @@ export default function RefundPolicy() {
         <h2 className={h2}>Contact</h2>
         <p className={`${p} mt-2`}>
           Refund questions?{' '}
-          <a href="mailto:support@shiftguardapp.com" className="text-ink underline">
-            support@shiftguardapp.com
+          <a href="mailto:support@shiftguard.app" className="text-ink underline">
+            support@shiftguard.app
           </a>
         </p>
       </div>

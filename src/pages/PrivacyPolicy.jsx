@@ -6,7 +6,7 @@ const ul = 'list-disc space-y-1 pl-5 font-body text-[15px] leading-relaxed text-
 
 export default function PrivacyPolicy() {
   return (
-    <LegalLayout title="Privacy Policy" effectiveDate="[Insert launch date]">
+    <LegalLayout title="Privacy Policy" effectiveDate="August 19, 2026.">
       <p className={p}>
         This policy explains what information ShiftGuard ("we," "us") collects when you use the
         ShiftGuard app, why we collect it, and who we share it with. ShiftGuard helps gig
@@ -142,8 +142,8 @@ export default function PrivacyPolicy() {
         <h2 className={h2}>Contact</h2>
         <p className={`${p} mt-2`}>
           Questions about this policy?{' '}
-          <a href="mailto:support@shiftguardapp.com" className="text-ink underline">
-            support@shiftguardapp.com
+          <a href="mailto:support@shiftguard.app" className="text-ink underline">
+            support@shiftguard.app
           </a>
         </p>
       </div>

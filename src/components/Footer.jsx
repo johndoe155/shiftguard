@@ -31,8 +31,8 @@ export default function Footer() {
               Refund Policy
             </Link>
             {/* TODO: replace with your real support address once the domain is live */}
-            <a href="mailto:support@shiftguardapp.com" className="transition hover:text-paper">
-              support@shiftguardapp.com
+            <a href="mailto:support@shiftguard.app" className="transition hover:text-paper">
+              support@shiftguard.app
             </a>
           </nav>
         </div>

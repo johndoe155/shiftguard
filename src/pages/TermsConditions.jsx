@@ -6,7 +6,7 @@ const ul = 'list-disc space-y-1 pl-5 font-body text-[15px] leading-relaxed text-
 
 export default function TermsConditions() {
   return (
-    <LegalLayout title="Terms &amp; Conditions" effectiveDate="[Insert launch date]">
+    <LegalLayout title="Terms &amp; Conditions" effectiveDate="August 19, 2026.">
       <p className={p}>
         These terms govern your use of ShiftGuard (the "Service"). By creating an account, you
         agree to them. If you don't agree, please don't use the Service.
@@ -105,7 +105,7 @@ export default function TermsConditions() {
       <div>
         <h2 className={h2}>10. Governing law</h2>
         <p className={`${p} mt-2`}>
-          These terms are governed by the laws of [insert your country/state of residence],
+          These terms are governed by the laws of Oyo State, Nigeria,
           without regard to conflict-of-law principles.
         </p>
       </div>
@@ -114,8 +114,8 @@ export default function TermsConditions() {
         <h2 className={h2}>Contact</h2>
         <p className={`${p} mt-2`}>
           Questions about these terms?{' '}
-          <a href="mailto:support@shiftguardapp.com" className="text-ink underline">
-            support@shiftguardapp.com
+          <a href="mailto:support@shiftguard.app" className="text-ink underline">
+            support@shiftguard.app
           </a>
         </p>
       </div>
